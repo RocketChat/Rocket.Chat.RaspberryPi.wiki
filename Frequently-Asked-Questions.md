@@ -19,9 +19,9 @@ A:  From experience of running Mongo on Pi for a few months - I would not recomm
 
 **_Q:  Everything is working, except mobile apps.  My mobile app shows only a blue and white screen when connecting to my RockOnPi ?!_**
 
-A:  Known issue https://github.com/RocketChat/Rocket.Chat.Cordova/issues/59  , hopefully fixed soon.  Meanwhile, the bypass is to write down your ngrok URL - don't kill ngrok to maintain same URL.  Then restart the server, using the `ROOT_URL` set to the correct ngrok URL.  That _should_ bypass the bug.
+A:  Known issue https://github.com/RocketChat/Rocket.Chat.Cordova/issues/59  , hopefully fixed soon.  Meanwhile, the bypass is to write down your ngrok URL - don't kill ngrok to maintain same URL.  Then restart the server, using the `ROOT URL` set to the correct ngrok URL.  That should bypass the bug.
 
-_**Q:  Video and audio chat, plus screensharing are not working?  Is it because of the RockOnPi being a low power server? If it is, I understand :(  **_
+__ Q:  Video and audio chat, plus screensharing are not working?  Is it because of the RockOnPi being a low power server? If it is, I understand :(  __
 
 A:  NO!   It is because you shared the `http://` ngrok link instead of `https://` ngrok link.  Share the `https://` ngrok link and video chat, audio chat, and screensharing will all work.
 
