@@ -1,5 +1,3 @@
-#Frequently Asked Questions
-
 Proudly maintained by the Rocket.Chat on RaspberryPi  (_RockOnPi_)  Community 
 
 **_Q:   Can Rocket.Chat run on Pi One - model B,  model B+, or model A_**
