@@ -27,6 +27,11 @@ _<b> Q:  Video and audio chat, plus screensharing are not working?  Is it becaus
 
 A:  NO!   It is because you shared the `http://` ngrok link instead of `https://` ngrok link.  Share the `https://` ngrok link and video chat, audio chat, and screensharing will all work.
 
+_<b> Q:  Come'on, you're joking!  This must be a PR stunt?!   A $30 on-premise server handling a hundred users and thousands of messages?  Can't be real -  I'm paying cloudy Smack thousands a month for the same sorta service. </b>_
+
+A:  Well, welcome to RockOnPi 2016!  Judge for yourself.  Come talk to some RockOnPi community members at https://demo.rocket.chat/channel/raspberrypi  or check out our currently available [list of globally available community servers]().
+
+
 _**Q:  Luv this hacking ... where do you guys hangout?**_
 
 A: Come on over!   Join the fun.    We're in https://demo.rocket.chat/ .... go into public channel #raspberrypi   See you soon!
