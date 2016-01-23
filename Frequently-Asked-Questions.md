@@ -29,7 +29,7 @@ A:  NO!   It is because you shared the `http://` ngrok link instead of `https://
 
 _<b> Q:  Come'on, you're joking!  This must be a PR stunt?!   A $30 on-premise server handling a hundred users and thousands of messages?  Can't be real -  I'm paying cloudy Smack thousands a month for the same sorta service. </b>_
 
-A:  Well, welcome to RockOnPi 2016!  Judge for yourself.  Come talk to some RockOnPi community members at https://demo.rocket.chat/channel/raspberrypi  or check out our currently available [list of globally available community servers]().
+A:  Well, welcome to RockOnPi 2016!  Judge for yourself.  Come talk to some RockOnPi community members at https://demo.rocket.chat/channel/raspberrypi  or check out our currently available [list of globally available community servers](https://github.com/RocketChat/Rocket.Chat.RaspberryPi/wiki/RockOnPi-Community-Servers).
 
 
 _**Q:  Luv this hacking ... where do you guys hangout?**_
