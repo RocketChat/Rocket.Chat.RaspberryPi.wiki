@@ -21,6 +21,10 @@ A:  From experience of running Mongo on Pi for a few months - I would not recomm
 
 A:  Known issue https://github.com/RocketChat/Rocket.Chat.Cordova/issues/59  , hopefully fixed soon.  Meanwhile, the bypass is to write down your ngrok URL - don't kill ngrok to maintain same URL.  Then restart the server, using the `ROOT_URL` set to the correct ngrok URL.  That _should_ bypass the bug.
 
+**_Q:  Video and audio chat, plus screensharing are not working?  Is it because of the RockOnPi being a low power server? If it is, I understand :(  _**
+
+A:  NO!   It is because you shared the `http://` ngrok link instead of `https://` ngrok link.  Share the `https://` ngrok link and video chat, audio chat, and screensharing will all work.
+
 _**Q:  Luv this hacking ... where do you guys hangout?**_
 
 A: Come on over!   Join the fun.    We're in https://demo.rocket.chat/ .... go into public channel #raspberrypi   See you soon!
