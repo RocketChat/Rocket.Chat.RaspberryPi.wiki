@@ -2,5 +2,5 @@ This is an ever changing list of servers, maintained courtesy of RockOnPi commun
 
 Feel free to create an account and mingle!   Or add your server to the list and join the fun @RockOnPi !
 
-* [david.kanter's pi 2](http://e1421f25.ngrok.io/channel/general)
+* [david.kanter's pi 2](https://e1387663.ngrok.io/channel/general)
 * [sing.li's  pi 2](https://3387c098.ngrok.io/)
