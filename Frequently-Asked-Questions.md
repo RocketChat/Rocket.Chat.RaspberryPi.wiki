@@ -1,8 +1,5 @@
 Proudly maintained by the Rocket.Chat on RaspberryPi  (_RockOnPi_)  Community 
 
-**_Q:   Can Rocket.Chat run on Pi One - model B,  model B+, or model A_**
-
-A:   YES!   Community member @dashan (in https://demo.rocket.chat/ ) has reported success.  Hopefully he/she will share the steps shortly.
 
 **_Q:  I am getting this error -  /home/server/Rocket.Chat/programs/server/npm/npm-bcrypt/node_modules/bcrypt/build/Release/bcryptlib.node wrong ELF class: ELFCLASS6_**
 
@@ -26,6 +23,11 @@ A:  Known issue https://github.com/RocketChat/Rocket.Chat.Cordova/issues/59  , h
 _<b> Q:  Video and audio chat, plus screensharing are not working?  Is it because of the RockOnPi being a low power server? If it is, I understand :(  </b>_
 
 A:  NO!   It is because you shared the `http://` ngrok link instead of `https://` ngrok link.  Share the `https://` ngrok link and video chat, audio chat, and screensharing will all work.
+
+
+**_Q:   Can Rocket.Chat run on Pi One - model B,  model B+, or model A_**
+
+A:   YES!   Community member @dashan (in https://demo.rocket.chat/ ) has reported success.  These older versions of Pi runs the v6 binaries - and so behavior can be different.  @dashan had to use his own Mongo 3.x server, hosted on SUSE Linux, instead of the MongoLab instances.   The Model B binaries did not work with the MongoLab Sandbox instances.
 
 _<b> Q:  Come'on, you must be joking!   A $30 on-premise server handling a hundred users and thousands of messages?  Can't be real -  I'm paying cloudy Smack thousands a month for the same sorta service. </b>_
 
