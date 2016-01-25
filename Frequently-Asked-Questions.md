@@ -36,6 +36,6 @@ A:  Well, welcome to _RockOnPi 2016_!  Judge for yourself.  Come talk to some Ro
 
 _**Q:  Luv this hacking ... where do you guys hangout?**_
 
-A: Come on over!   Join the fun.    We're in https://demo.rocket.chat/ .... go into public channel #raspberrypi   See you soon!
+A: Come on over!   Join the fun.    We're in https://demo.rocket.chat/ .... go into public channel [#raspberrypi](https://demo.rocket.chat/channel/raspberrypi)   See you soon!
 
 
