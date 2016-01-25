@@ -15,7 +15,7 @@ A:  Please make sure you are working with a fresh install of the latest *Raspbia
 A:  From experience of running Mongo on Pi for a few months - I would not recommend it.  Mainly the probability of data corruption is rather high.  If the Pi voltage suddenly dip - SD card corruption can often happen.  Having said this, there are community projects that trickle charge an inexpensive USB power pack as a Uninterruptable Power Supply (UPS).   And our own community member   @julien.reichardt in https://demo.rocket.chat  is forging new frontier  in an attempt to port Mongo 3 to run on the Pi for Rocket.Chat ! 
   
 
-**_Q:  Everything is working, except mobile apps.  My mobile app shows only a blue and white screen when connecting to my RockOnPi ?!_**
+**_Q:  Help! My mobile apps are not working! They show only a blue and white screen when connecting to my RockOnPi ?!_**
 
 A:  Known issue https://github.com/RocketChat/Rocket.Chat.Cordova/issues/59  , hopefully fixed soon.  Meanwhile, the bypass is to write down your ngrok URL - don't kill ngrok to maintain same URL.  Then restart the server, using the `ROOT URL` set to the correct ngrok URL.  That should bypass the bug.
   
