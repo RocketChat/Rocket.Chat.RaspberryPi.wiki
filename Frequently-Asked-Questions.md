@@ -29,6 +29,10 @@ A:  NO!   It is because you shared the `http://` ngrok link instead of `https://
 
 A:   YES!   Community member @dashan (in https://demo.rocket.chat/ ) has reported success.  These older versions of Pi runs the v6 binaries - and so behavior can be different.  @dashan had to use his own Mongo 3.x server, hosted on SUSE Linux, instead of the MongoLab instances.   The Model B binaries did not work with the MongoLab Sandbox instances.
 
+_<b> Q:  Can RockOnPi run on other OS?  </b>_
+
+A:   YES!   Come and talk to our community!  Successful installs hves been reported for ArchLinux, and OSMC - with more coming soon!!
+
 _<b> Q:  Come'on, you must be joking!   A $30 on-premise server handling a hundred users and thousands of messages?  Can't be real -  I'm paying cloudy Smack thousands a month for the same sorta service. </b>_
 
 A:  Well, welcome to _RockOnPi 2016_!  Judge for yourself.  Come talk to some RockOnPi community members at https://demo.rocket.chat/channel/raspberrypi  or check out our currently available [list of globally available community servers](https://github.com/RocketChat/Rocket.Chat.RaspberryPi/wiki/RockOnPi-Community-Servers).
