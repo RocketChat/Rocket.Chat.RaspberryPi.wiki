@@ -31,7 +31,7 @@ A:   YES!   Community member @dashan (in https://demo.rocket.chat/ ) has reporte
 
 _<b> Q:  Can RockOnPi run on other OS?  </b>_
 
-A:   YES!   Come and talk to our community!  Successful installs hves been reported for ArchLinux, and OSMC - with more coming soon!!
+A:   YES!   Come and talk to our community!  Successful installs have already been reported for ArchLinux, and OSMC - with more coming soon!!
 
 _<b> Q:  Come'on, you must be joking!   A $30 on-premise server handling a hundred users and thousands of messages?  Can't be real -  I'm paying cloudy Smack thousands a month for the same sorta service. </b>_
 
