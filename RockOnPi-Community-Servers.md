@@ -6,5 +6,4 @@ Feel free to create an account and mingle!   Or add your server to the list and 
 * [david.kanter's pi B+](https://f2bb1292.ngrok.io)
 * [sing.li's  pi 2](https://3387c098.ngrok.io/) -  Now with *HubotOnPi* !    Just try `bot help` once you've created an account and logged in.   [Hubot](https://hubot.github.com/docs/) technology empowers you to monitor or control ANYTHING connected to your Pi from ANYWHERE just using your mobile device via RockOnPi.   Have fun!
 * [elpatron's pi 2](https://rocketchat.drinkmore.beer)
-* [Off's pi2](http://176.190.133.189/) No ssl encryption and no domain name, an out of the box rocket.chat install to talk with my friends about life & video games ;)
 * [ThaMunsta's pi 2 Model B](http://rocket.nervesocket.com/) RASPBIAN JESSIE running RC for pi.
