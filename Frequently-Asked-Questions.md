@@ -1,5 +1,8 @@
 Proudly maintained by the Rocket.Chat on RaspberryPi  (_RockOnPi_)  Community 
 
+_<b> Q:  I am getting this error -  curl: (60) SSL certificate problem: unable to get local issuer certificate </b>_
+
+A:  This is recent problem with Debian stable - certificates are out of date. See [this github issue](https://github.com/4commerce-technologies-AG/meteor/issues/37) for a fix.  
 
 **_Q:  I am getting this error -  /home/server/Rocket.Chat/programs/server/npm/npm-bcrypt/node_modules/bcrypt/build/Release/bcryptlib.node wrong ELF class: ELFCLASS6_**
 
@@ -10,8 +13,7 @@ A:   Please make sure you follow the instruction here:  https://github.com/Rocke
 
 A:  Please make sure you are working with a fresh install of the latest *Raspbian Jessie*!   This error indicates that you are working with the older Raspbian Wheezy OS image.
 
-**_Q:  Can I run mongodb on the Pi also?  I'd like to keep everything together._**
-
+_<b> Q:  Can I run mongodb on the Pi also?  I'd like to keep everything together. </b>_
 A:  From experience of running Mongo on Pi for a few months - I would not recommend it.  Mainly the probability of data corruption is rather high.  If the Pi voltage suddenly dip - SD card corruption can often happen.  Having said this, there are community projects that trickle charge an inexpensive USB power pack as a Uninterruptable Power Supply (UPS).   And our own community member   @julien.reichardt in https://demo.rocket.chat  is forging new frontier  in an attempt to port Mongo 3 to run on the Pi for Rocket.Chat ! 
   
 
