@@ -5,7 +5,7 @@ Feel free to create an account and mingle!   Or add your server to the list and 
 
 * [david.kanter's pi B+](https://e9cad43f.ngrok.io)
 * [sing.li's  pi 2](https://b47c2a07.ngrok.io/) -  Now with *HubotOnPi* !    Just try `bot help` once you've created an account and logged in.   [Hubot](https://hubot.github.com/docs/) technology empowers you to [monitor or control ANYTHING connected to your Pi from ANYWHERE](https://github.com/RocketChat/Rocket.Chat.RaspberryPi/tree/master/CONTRIB/monitor_and_control_anything_anywhere_with_hubot) just using your mobile device via RockOnPi.   Have fun!
-* [elpatron's pi 2](https://rocketchat.drinkmore.beer) (Offline for a couple of days, relaunched soon!)
+* [elpatron's pi 2](https://rocketchat.drinkmore.beer)
 * [ThaMunsta's pi 2 Model B](http://rocket.nervesocket.com/) RASPBIAN JESSIE running RC for pi.
 * [david.kanter's pi 2]() --OFFLINE-- This pi is running a motion detector that alerts me when someone walks into the room. It posts a notification to #general. [PIR-Burgler-Alarm](https://github.com/dmkanter/PIR-burgler-alarm). To get it working, just change the curl command in the linked program to the integration web hook link. I added a plant soil moisture sensor to this pi also, and now it chats me when the plant needs water. Code for it [here](https://gist.github.com/dmkanter/3648c8ddee3e21432940). If you have questions, tweet me (@dmkanter) or find me in the #raspberrypi channel on the rocket.chat demo server, same username.
 
