@@ -2,7 +2,7 @@ This is an ever changing list of servers, maintained courtesy of RockOnPi commun
 
 Feel free to create an account and mingle!   Or add your server to the list and join the fun @RockOnPi !
 
-* [sing.li's  $5 Pi Zero server](https://8bc39b73.ngrok.io/)  Just amazing what you can do with such an inexpensive and small machine - up for a limited time only
+* [sing.li's  $5 Pi Zero server](https://1e32dea0.ngrok.io/)  Just amazing what you can do with such an inexpensive and small machine - up for a limited time only
 * [david.kanter's pi B+](https://e9cad43f.ngrok.io)
 * [sing.li's  pi 2](https://2fb86407.ngrok.io/) -  Now with *HubotOnPi* !    Just try `bot help` once you've created an account and logged in.   [Hubot](https://hubot.github.com/docs/) technology empowers you to [monitor or control ANYTHING connected to your Pi from ANYWHERE](https://github.com/RocketChat/Rocket.Chat.RaspberryPi/tree/master/CONTRIB/monitor_and_control_anything_anywhere_with_hubot) just using your mobile device via RockOnPi.   Have fun!
 * [elpatron's pi 2](https://rocketchat.drinkmore.beer) secured by [Let´s Encrypt](https://letsencrypt.org/)
