@@ -1,7 +1,7 @@
 This is an ever changing list of servers, maintained courtesy of RockOnPi community members, for your use and experimentation.  
 
 Feel free to create an account and mingle!   Or add your server to the list and join the fun @RockOnPi !
-* [sing.li's  pi 3](https://rocketchat.pagekite.me/) -   Now with *HubotOnPi* !    Just try `bot help` once you've created an account and logged in.   [Hubot](https://hubot.github.com/docs/) technology empowers you to [monitor or control ANYTHING connected to your Pi from ANYWHERE]
+* [sing.li's  pi 3](https://rocketchat.pagekite.me/) -  Running an nginx load-balanced Rocket.Chat cluster with 3 instances on 1 Pi !   Now with *HubotOnPi* !    Just try `bot help` once you've created an account and logged in.   [Hubot](https://hubot.github.com/docs/) technology empowers you to [monitor or control ANYTHING connected to your Pi from ANYWHERE]
 * [sing.li's  $5 Pi Zero server](https://1e32dea0.ngrok.io/) (Sorry temporarily offline) Just amazing what you can do with such an inexpensive and small machine - up for a limited time only
 * [david.kanter's pi B+](https://e9cad43f.ngrok.io)
 (https://github.com/RocketChat/Rocket.Chat.RaspberryPi/tree/master/CONTRIB/monitor_and_control_anything_anywhere_with_hubot) just using your mobile device via RockOnPi.   Have fun!
