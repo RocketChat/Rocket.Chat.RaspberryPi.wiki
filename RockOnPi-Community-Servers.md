@@ -1,8 +1,8 @@
 This is an ever changing list of servers, maintained courtesy of RockOnPi community members, for your use and experimentation.  
 
 Feel free to create an account and mingle!   Or add your server to the list and join the fun @RockOnPi !
-* [sing.li's HA  pi 3 cluster](https://rocketchat.pagekite.me/) -  Running an nginx load-balanced Rocket.Chat cluster with SEVEN instances across two Fault Tolerant Pi !   Now with *HubotOnPi* !    New picture snapping bot using the Raspberry Pi camera!   Just try "/pix" when you are in #general to take a picture !
-* [sing.li's  $5 Pi Zero server](https://1e32dea0.ngrok.io/) (Sorry temporarily offline) Just amazing what you can do with such an inexpensive and small machine - up for a limited time only
+* [sing.li's HA  pi 3 cluster]() - OFFLINE for hardware upgrade -  Running an nginx load-balanced Rocket.Chat cluster with SEVEN instances across two Fault Tolerant Pi !   Now with *HubotOnPi* !    New picture snapping bot using the Raspberry Pi camera!   Just try "/pix" when you are in #general to take a picture !
+* [sing.li's  $5 Pi Zero server]() (Sorry temporarily offline) Just amazing what you can do with such an inexpensive and small machine - up for a limited time only
 * [david.kanter's pi B+](https://e9cad43f.ngrok.io)
 (https://github.com/RocketChat/Rocket.Chat.RaspberryPi/tree/master/CONTRIB/monitor_and_control_anything_anywhere_with_hubot) just using your mobile device via RockOnPi.   Have fun!
 * [elpatron's pi 2](https://rocketchat.drinkmore.beer) secured by [Let´s Encrypt](https://letsencrypt.org/)
