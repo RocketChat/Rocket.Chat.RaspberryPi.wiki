@@ -1,72 +1,4 @@
-# Rocket.Chat on Raspbian Stretch 
-
-Getting Rocket.Chat up and running on your 3B+  (3B and/or 2 will likely work similarly) cannot be simpler.
-
-You will need:
-
-* SD-card (Class 10)
-* Decent power supply
-* high speed internet connection to download things
-
-In three steps, you will have Rocket.Chat running.  They are:
-
-1. Prepare your SD-card
-1. Install snap daemon (Snap is an amazing open source technology from Canonical/Ubuntu that makes installing complex servers a piece of cake)
-1. Install Rocket.Chat via snap and configure/customize your server
-
-### Prepare your SD-card
-
-1. Download _Raspbian Stretch Lite_ image from https://www.raspberrypi.org/downloads/raspbian/  and get your SD-card ready following the installation guide on that site. Log in to your Pi with the standard username "pi" and password "raspberry" and change the default password `passwd`.
-
-1. Now set your locales, timezone and keyboard layout with `sudo raspi-config`.
-
-### Install snapd
-
-From an ssh connection to your Pi server:
-
-```
-sudo apt install snapd
-```
-
-`sudo reboot` now reboot your Pi (according to https://docs.snapcraft.io/installing-snap-on-raspbian/6754)
-
-### Install Rocket.Chat snap
-
-From an ssh connection to your Pi server:
-
-`sudo snap install rocketchat-server` This will take a couple of minutes. PLEASE BE PATIENT - I know how hard that can be thinking about your private social network that is about to be birthed.  BUT PLEASE wait at least 2 minutes after everything has completed.
-
-### Test your installation
-
-Finally!   You can now point your browser (on a laptop or PC on the same network as the Pi server) to https://<your pi's ip address>:3000/ to access your Rocket.Chat server! 
-
-Create the first user, which will become the server's administrator. Have fun!
-
-If you want to easily put your Pi on a domain (assuming you have purchased or own a domain) securely, you can use either:
-
-1.  the built-in caddy server -- see all the related instructions on our [snap auto SSL with Lets Encrypt and Caddy documentation](https://rocket.chat/docs/installation/manual-installation/ubuntu/snaps/autossl/#enabling-caddy) 
-1.  the instructions to add **NGINX professional grade reverse proxy** following immediately
-
-
 # Adding Nginx reverse proxy to your Raspbian Stretch Installation of Rocket.Chat Server
-
-If you want to run Rocket.Chat on a standard Raspbian Stretch installation follow along! I have a running installation on my RaspberryPi 3B+ but I'm sure previous models (2 or 3B) will work alike.
-
-## Prerequisites
-
-* Raspberry Pi 2 or newer
-* SD-card (Class 10)
-* Decent power supply
-* Static ip address and a domain pointing to it OR some DynDNS service - configure your router to forward ports 80 and 443 to the pi
-
-### Prepare your SD-card
-
-Download a Raspbian image from https://www.raspberrypi.org/downloads/raspbian/ (I chose _Raspbian Stretch Lite_) and get your SD-card ready following the installation guide on that site. Log in to your Pi with the standard username "pi" and password "raspberry" and change the default password `passwd`.
-Now set your locales, timezone and keyboard layout with `sudo raspi-config`.
-
-### Firewall
-
-Set up a Firewall (#TODO)
 
 ### Backports Repository
 
@@ -93,17 +25,7 @@ sudo apt update
 
 ### Install Snapd, Nginx and Certbot
 
-```
-sudo apt install snapd
-sudo apt install nginx python-certbot-nginx -t stretch-backports
-```
-
-`sudo reboot` now reboot your Pi (according to https://docs.snapcraft.io/installing-snap-on-raspbian/6754)
-
-### Install Rocket.Chat Snap
-
-`sudo snap install rocketchat-server` This will take a couple of mintues. Wait about 2 minutes after everything has completed.
-
+`sudo apt install nginx python-certbot-nginx -t stretch-backports`
 `sudo systemctl disable snap.rocketchat-server.rocketchat-caddy.service` to disable the Caddy webserver that comes with the snap since we are going to use Nginx.
 
 ### Nginx configuration
@@ -209,4 +131,4 @@ After answering some questions to certbot your new SSL certificates should be re
 
 ### Test your installation
 
-Now point your browser to <example.com> to access your Rocket.Chat server! Create the first user, which will become the server's adminsitrator. Have fun!
+Now point your browser to <example.com> to access your Rocket.Chat server!
